@@ -1,0 +1,47 @@
+/* File: src/App.css */
+:root{
+  --bg:#0f1724; /* deep navy */
+  --card:#0b1220;
+  --accent:#7c3aed; /* purple */
+  --muted:#94a3b8;
+}
+
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,ui-sans-serif,system-ui,Arial;background:linear-gradient(180deg,#071129 0%, #07192a 60%);color:#e6eef8}
+.wrap{min-height:100vh;padding:28px}
+.hero{display:flex;justify-content:space-between;align-items:center;padding:22px;border-radius:12px;background:linear-gradient(90deg, rgba(124,58,237,0.12), rgba(34,197,94,0.06));backdrop-filter:blur(6px);margin-bottom:20px}
+.hero-left{display:flex;align-items:center;gap:16px}
+.avatar{width:72px;height:72px;border-radius:14px;background:linear-gradient(135deg,var(--accent),#06b6d4);display:flex;align-items:center;justify-content:center;font-weight:700;color:#08101a}
+.hero h1{margin:0;font-size:22px}
+.tag{color:var(--muted);margin-top:6px}
+.btn{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600}
+.container{max-width:980px;margin:0 auto;display:grid;grid-template-columns:1fr;gap:18px}
+.card{background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));padding:18px;border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6);border:1px solid rgba(255,255,255,0.03)}
+.about p{color:var(--muted)}
+
+/* list styling for About -> experience list */
+.experience-list{margin:8px 0 0 18px;color:var(--muted);list-style:disc inside}
+
+.skills.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+
+/* small icon used in card headings */
+.card h3 .icon{width:20px;height:20px;vertical-align:middle;margin-right:8px}
+.skills .card h3{margin:0}
+.project-list{display:grid;grid-template-columns:1fr;gap:12px}
+.project{transition:transform .18s ease,box-shadow .18s ease}
+.project:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(2,6,23,0.6)}
+.link{text-decoration:underline;color:var(--muted)}
+
+/* contact links: make them white and readable */
+.contact a{color:#ffffff;text-decoration:none}
+.contact a:visited{color:#ffffff}
+.contact a:hover{text-decoration:underline;opacity:0.95}
+.exp-row{display:flex;flex-direction:column;gap:12px}
+.exp-row ul{margin:8px 0 0 18px;color:var(--muted)}
+.muted{color:var(--muted)}
+.footer{text-align:center;padding:16px;color:var(--muted);opacity:0.9}
+
+@media(min-width:900px){
+  .container{grid-template-columns:1fr 380px}
+  .project-list{grid-template-columns:1fr}
+}
